@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "NoteS",
+    "slug": "BlanK_Exp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/rastaAlien4.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logo_eyeFrog.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo_eyeFrog.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.BlanK_Exp"
+    },
+    "web": {
+      "favicon": "./assets/logo_eyeFrog.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "50e5bbf7-6e6b-417c-8510-2e3a38e50389"
+      }
+    }
+  }
+}
